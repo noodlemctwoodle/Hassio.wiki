@@ -1,6 +1,7 @@
-## Software
-[Hassio Docker Install](https://github.com/noodlemctwoodle/hassio/wiki/Install-Hass.io)
+## Guides
+[Hassio Docker](https://github.com/noodlemctwoodle/hassio/wiki/Install-Hass.io)
 
+[NGINX & LetsEncrypt](https://github.com/noodlemctwoodle/hassio/wiki/Guide---NGINX-&-Lets-Encrypt)
 
 
 ## Hardware
