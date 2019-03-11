@@ -1,5 +1,7 @@
 ## Software
-WIP
+[Hassio Docker Install](https://github.com/noodlemctwoodle/hassio/wiki/Install-Hass.io)
+
+
 
 ## Hardware
 [Google Home](https://github.com/noodlemctwoodle/hassio/wiki/Google-Home)
