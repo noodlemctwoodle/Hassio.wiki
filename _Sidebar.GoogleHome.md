@@ -3,13 +3,13 @@ WIP
 
 ## Hardware
 [Google Home](https://github.com/noodlemctwoodle/hassio/wiki/Google-Home)
-***
+
 [Nest](https://github.com/noodlemctwoodle/hassio/wiki/Nest)
-***
+
 [PSense](https://github.com/noodlemctwoodle/hassio/wiki/PFSense)
-***
+
 [Philips Hue](https://github.com/noodlemctwoodle/hassio/wiki/Philips-Hue)
-***
+
 
 
 [Sonoff SV](https://github.com/noodlemctwoodle/hassio/wiki/Sonoff-SV)
