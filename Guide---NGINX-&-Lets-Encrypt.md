@@ -1,6 +1,3 @@
-# Install NGINX and Configure Lets Encrypt
-
-
 ## Requirements
 !! Port '80' and Port '443' are forwarded on you firewall to the IP address of you NGINX host !!
 
