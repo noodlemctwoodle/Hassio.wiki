@@ -52,10 +52,12 @@ Create a proxy file for NGINX
 ```
 sudo nano /etc/nginx/sites-available/{config-name}
 ```
-### Edit the NGINX proxy file
-- If you are setting up NGINX for [HassioContainers](https://github.com/noodlemctwoodle/Hassio-Containers/blob/master/nginx/config/HassioContainers) copy this config file and replace the details to reflect your netowrk configuration. You can comment out or remove any 'proxy_pass' script blocks you are not going to use
-- If you are setting up NGINX for [Hassio](https://github.com/noodlemctwoodle/Hassio-Containers/blob/master/hassio-docker/config/hassio) reverse proxy copy this config file and replace the details to reflect your netowrk configuration.
+### Edit the Hassio NGINX proxy file
+- If you are setting up NGINX for [Hassio](https://github.com/noodlemctwoodle/Hassio-Containers/blob/master/nginx/container-proxy-configs/nginx-hassio) reverse proxy copy this config file, replace the details to reflect your network configuration and rename the file to a name of your choice without an extension.
 
+### Adding additional containers
+- If you are setting up NGINX for [additional containers](https://github.com/noodlemctwoodle/Hassio-Containers/blob/master/nginx/container-proxy-configs/nginx-containers) copy this config file, replace the details to reflect your network configuration and rename the file to a name of your choice without an extension. 
+_You can comment out or remove any 'proxy_pass' script blocks you are not going to use_
 
 Here are some of the examples you will need to change
 
