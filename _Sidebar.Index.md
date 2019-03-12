@@ -9,7 +9,7 @@
 
 [Nest](https://github.com/noodlemctwoodle/hassio/wiki/Nest)
 
-[PSense](https://github.com/noodlemctwoodle/hassio/wiki/PFSense)
+[PFSense](https://github.com/noodlemctwoodle/hassio/wiki/PFSense)
 
 [Philips Hue](https://github.com/noodlemctwoodle/hassio/wiki/Philips-Hue)
 
