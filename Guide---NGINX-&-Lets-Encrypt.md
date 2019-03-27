@@ -21,6 +21,13 @@ cd letsencrypt/
 ./letsencrypt-auto --server \ https://acme-v01.api.letsencrypt.org/directory --help
 ```
 
+If NGINX is running you can use this command to STOP NGINX, generate the cert and then START NGINX
+
+```
+./letsencrypt-auto certonly --standalone --pre-hook "service nginx stop" --post-hook "service nginx start" --expand -d <url1>,<url2>....
+```
+
+
 ### Create Certificate/s
 Once downloaded, you will need to get your certificate, run the following command and follow the on screen prompts
 ```
