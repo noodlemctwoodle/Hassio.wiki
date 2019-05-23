@@ -26,7 +26,7 @@ Intel-NUC
 ```
 mkdir hassio
 cd hassio
-git clone https://github.com/home-assistant/hassio-build.git
+git clone https://github.com/home-assistant/hassio-installer.git
 cd hassio-build/install/
 ```
 
