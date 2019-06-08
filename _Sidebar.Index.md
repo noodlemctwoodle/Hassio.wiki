@@ -3,6 +3,8 @@
 
 [NGINX & LetsEncrypt](https://github.com/noodlemctwoodle/hassio/wiki/Guide---NGINX-&-Lets-Encrypt)
 
+[Hassio to UnRaid SSH](https://github.com/noodlemctwoodle/Hassio/wiki/Persistent-Hassio-to-UnRaid-SSH-RSA-Authentication)
+
 
 ## Hardware
 [Google Home](https://github.com/noodlemctwoodle/hassio/wiki/Google-Home)
