@@ -1,4 +1,4 @@
-This guide explains how to install Hassio on Ubuntu Server 18.04 running Docker CE
+This guide explains how to install Hassio on Ubuntu Server 19.10 running Docker CE
 
 ### Requirements
 - docker-ce
@@ -11,7 +11,7 @@ This guide explains how to install Hassio on Ubuntu Server 18.04 running Docker 
 - apparmor-utils
 - network-manager
 - Run
-- Run as root (sudo su):
+
 
 You may need to install the Universe repo for some of the requirements 
 ```
@@ -21,50 +21,14 @@ sudo add-apt-repository universe
 ### Supported Machine types
 Intel-NUC
 
-### Configuration
+### Run
+Run as root (sudo su):
+```
+curl -sL https://raw.githubusercontent.com/home-assistant/hassio-installer/master/hassio_install.sh | bash -s --machine 'intel-nuc' --data-share '/mnt/data/homeassistant' 
+
 
 ```
-mkdir hassio
-cd hassio
-git clone https://github.com/home-assistant/hassio-installer.git
-cd hassio-installer
-```
 
-### Adjust the hassio_install script to fit your storage locations
-```
-nano hassio_install
-```
-Adjust the following lines to set the storage to a location of your choice
-```
-DATA_SHARE=/usr/share/hassio
-```
-Set this location to a place of your choice, I have mine on an SSD that is dedicated to the the docker container configurations
-
-EXAMPLE:
-
-```
-/config/data/docker/hassio
-```
-
-### Make script executable 
-```
-chmod u+x hassio_install
-```
-
-Place the script under /usr/local/bin folder and run the script
-```
-.\hassio_install
-```
-
-### Check Hassio installed correctly 
-```
-docker ps -a
-```
-
-You should see the following containers are up and running 
-```
-homeassistant/qemux86-64-homeassistant 
-homeassistant/amd64-hassio-supervisor
 ```
 
 ## Configure Hass.io for remote access using NGINX reverse proxy
