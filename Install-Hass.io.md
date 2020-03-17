@@ -25,11 +25,9 @@ Intel-NUC
 Run as root (sudo su):
 ```
 curl -sL https://raw.githubusercontent.com/home-assistant/hassio-installer/master/hassio_install.sh | bash -s --machine 'intel-nuc' --data-share '/mnt/data/homeassistant' 
-
-
 ```
 
-```
+
 
 ## Configure Hass.io for remote access using NGINX reverse proxy
 Using the [NGINX Guide](https://github.com/noodlemctwoodle/Hassio-Containers/blob/master/nginx/README.md) create a new certificate for your Hass.io instance. If you have already installed NGINX and Lets Encrypt start from the section 'Create Certificate/s' and generate a new certificate for this Hass.io instance and complete the rest of the guide. 
